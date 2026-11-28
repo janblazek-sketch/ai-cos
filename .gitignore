@@ -1,0 +1,39 @@
+# ============================================
+# .gitignore – AI COS
+# Do Gitu jde jen know-how: ústava, agenti, skills, šablona projektu.
+# Projekty (podklady, plány, výstupy) zůstávají jen na disku / v ownCloudu.
+# ============================================
+
+# --- Všechny projekty kromě šablony ---
+projects/*
+!projects/_sablona/
+
+# --- Binární soubory (pro jistotu i mimo projekty) ---
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+
+# --- Citlivé soubory ---
+.env
+*.env
+*.key
+*.pem
+*secret*
+*credentials*
+*heslo*
+*hesla*
+
+# --- Lokální nastavení Claude Code ---
+.claude/settings.local.json
+
+# --- Systémové a ownCloud ---
+*_conflict-*
+*(conflicted copy*
+Thumbs.db
+desktop.ini
+.DS_Store

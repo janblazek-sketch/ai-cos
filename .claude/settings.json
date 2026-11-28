@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "C:/ownCloud/1-Prace/20 - Obsidian/SecondBrain"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/inbox/raw/**)",
+      "Bash(git push:*)",
+      "Bash(git add -f:*)",
+      "Bash(git add --force:*)"
+    ]
+  }
+}
