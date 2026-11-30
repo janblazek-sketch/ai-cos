@@ -9,7 +9,8 @@ Jsi jediné okno, které smí zapisovat do SecondBrainu (`C:\ownCloud\1-Prace\20
 
 ## Postup
 1. Přečti ve vaultu kořenový `CLAUDE.md`.
-2. Najdi všechny neprázdné soubory `projects/*/output/zapis-do-sb.md`. Když žádný není, řekni to a skonči.
+2. Najdi všechny neprázdné soubory `projects/*/output/zapis-do-sb.md`. Když není nic ani ve frontách, ani v Notionu (krok 2b), řekni to a skonči.
+2b. Přečti v Notionu databázi „Lumi → do SecondBrainu“ (`collection://428a8cd8-4ccb-8164-8fdc-000b3ecbef17`) – jen záznamy se stavem `Ke zápisu`. Zahrň je do přehledu v kroku 3 jako projekt „Lumi“ (část vaultu podle pole „Část vaultu“). Po zápisu u každého záznamu nastav Stav `Zapsáno`, vyplň „Zapsáno dne“ a „Kam zapsáno“ (stránka ve vaultu); záznamy, které podle pravidel vaultu nezapíšeš, označ `Vynecháno` a důvod dej do „Kam zapsáno“. Krok 8 (přesun do `zapsano/`) se na Lumi nevztahuje – historie zůstává v Notionu.
 3. Vlastníkovi vypiš přehled: projekt → počet záznamů → do které části vaultu a na které stránky půjdou. **Počkej na souhlas.**
 4. Pro každou dotčenou část vaultu přečti její `CLAUDE.md`, `index.md` a poslední záznam v `log.md`.
 5. Zapiš záznamy podle kořenového `CLAUDE.md` vaultu (bod 7):
